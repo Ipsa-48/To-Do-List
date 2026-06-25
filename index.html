@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do List</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="heading">
+        <div class="main-heading">
+          <i class="fa-solid fa-list-ul"></i>
+          <h1>To Do List</h1>
+        </div>
+
+        <p>Stay organized and get things done.</p>
+
+        <div class="stats">
+          <span class="total-task">Tasks: 0</span>
+          <span class="completed-task">Completed: 0</span>
+        </div>
+      </div>
+      <div class="filter-buttons">
+    <button id="all-btn">All</button>
+    <button id="active-btn">Active</button>
+    <button id="completed-btn">Completed</button>
+</div>
+      <form>
+        <input type="text" placeholder="What do you need to do today?" />
+
+        <button type="submit">ADD</button>
+      </form>
+
+      <div class="task-container">
+        <div class="empty-state">
+          <p>No tasks yet</p>
+          <p>Add your first task above</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
